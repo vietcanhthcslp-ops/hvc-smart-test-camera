@@ -1,0 +1,1 @@
+# hvc-smart-test-camera
